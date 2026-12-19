@@ -1,0 +1,5 @@
+[
+  {"host": "fw-edge-1", "product": "asa", "version": "9.20.4.49", "ssl_vpn": true, "interactive": true},
+  {"host": "fw-edge-2", "product": "asa", "version": "9.20.4.235", "ssl_vpn": true, "interactive": false},
+  {"host": "ftd-branch-1", "product": "ftd", "version": "7.4.12-HZ-3", "ssl_vpn": true, "interactive": true}
+]
